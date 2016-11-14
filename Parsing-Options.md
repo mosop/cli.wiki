@@ -43,3 +43,31 @@ This prints:
 ```
 hello :)
 ```
+
+### Accessing a Command Instance
+
+You can access a command instance in an optarg's context with the `command` method.
+
+```crystal
+class Smile < Cli::Command
+  class Options
+    on("--say-hello") { command.say_hello }
+  end
+
+  def say_hello
+    print "hello "
+  end
+
+  def run
+    puts ":)"
+  end
+end
+
+Smile.run %w(--say-hello)
+```
+
+This prints:
+
+```
+hello :)
+```
