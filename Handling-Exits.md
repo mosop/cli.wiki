@@ -22,7 +22,7 @@ If you raises an exception in a running context, Crystal CLI automatically rescu
 * Cli::Exit
 * Optarg::ParserError
 
-Otherwise, the process is forcefully terminated. In this case, an exit status is other than 0 and depends on Crystal.
+Otherwise, the process is forcefully terminated. In this case, an exit status may be other than 0 but depends on the exception.
 
 ```crystal
 class Command < Cli::Command
