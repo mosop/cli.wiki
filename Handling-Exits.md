@@ -17,7 +17,7 @@ Command.run # => 0
 
 ### Exceptional Exits
 
-If you raises an exception in a running context, Crystal CLI automatically rescues the exception only if the exception is one of the following exception types:
+If you raises an exception in a running context, Crystal CLI automatically rescues the exception only if the exception is one of the following types:
 
 * Cli::Exit
 * Optarg::ParserError
