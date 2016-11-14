@@ -1,18 +1,4 @@
-## Fundamentals
-
-Crystal CLI provides 4 fundamental classes: `Command`, `Supercommand`, `Options` and `Help`.
-
-Both `Command` and `Supercommand` inherit the `CommandBase` class that has several features commonly used.
-
-Once you make a class inherit `Command` or `Supercommand`, then `Options` and `Help` is automatically defined into the class.
-
-```crystal
-class YourCommand < Cli::Command
-end
-```
-
-This code seems that it simply defines the `YourCommand` class. But, actually, it also makes `YourCommand::Options` and `YourCommand::Help` defined internally.
-
+* [[Basics]]
 
 ### Parsing Options
 
