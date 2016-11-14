@@ -17,7 +17,12 @@ Command.run # => 0
 
 ### Exceptional Exits
 
-If you raises an exception unknown by Crystal CLI in a running context, `.run` does not rescue it. So the program is forcefully terminated by the exception.
+If you raises an exception in a running context, Crystal CLI automatically rescues the exception only if the exception is one of the following exception types:
+
+* Cli::Exit
+* Optarg::ParserError
+
+Otherwise, the program is forcefully terminated.
 
 ```crystal
 class Command < Cli::Command
@@ -28,11 +33,6 @@ end
 
 Command.run # => raises the error
 ```
-
-Crystal CLI handles the following exception types:
-
-* Cli::Exit
-* Optarg::ParserError
 
 [WIP]
 
