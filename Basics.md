@@ -9,7 +9,7 @@ end
 
 ## Running Commands
 
-To run a command, define a `#run` method in your command class and call the `.run` method with arguments.
+To run a command, define a `#run` method in your command class and call the `.run` method.
 
 ```crystal
 class Smile < Cli::Command
@@ -29,7 +29,7 @@ This prints:
 
 ### Passing Arguments
 
-You can pass arguments to a command.
+To pass argument to a command, call `.run` with arguments.
 
 ```crystal
 class Smile < Cli::Command
