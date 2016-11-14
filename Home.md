@@ -1,55 +1,6 @@
 * [[Basics]]
 * [[Parsing Options]]
 
-### Running a Command
-
-The virtual `CommandBase#run` method is the entry point for running your command.
-
-Your command's class will be instantiated and its `#run` method will be invoked after calling the static `.run` method.
-
-```crystal
-class AncientCommand < Cli::Command
-  def run
-    puts "We the Earth"
-  end
-end
-
-AncientCommand.run
-```
-
-This prints:
-
-```
-We the Earth
-```
-
-A command's instance is also accessible with the `command` method in option parser's scopes.
-
-```crystal
-class AncientCommand < Cli::Command
-  class Options
-    on("--understand") { command.understand }
-  end
-
-  def understand
-    puts "We know"
-  end
-
-  def run
-    puts "We the Earth"
-  end
-end
-
-AncientCommand.run %w(--understand)
-```
-
-This prints:
-
-```
-We know
-We the Earth
-```
-
 ## Handling Exit
 
 <a name="handling_exit"></a>
