@@ -12,7 +12,7 @@ class Smile < Cli::Command
 end
 ```
 
-To access values that are parsed by optarg, a command instance has accessor methods as same as the optarg's API.
+To access values that are parsed by optarg, a command instance has the same methods as the optarg's API.
 
 ```crystal
 class Smile < Cli::Command
