@@ -12,7 +12,7 @@ class Smile < Cli::Command
 end
 ```
 
-To access values, that are parsed by optarg, in a running context, use the following methods:
+To access parsed values in a running context, use the following methods:
 
 * options
 * args
