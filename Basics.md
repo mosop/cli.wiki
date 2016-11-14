@@ -2,7 +2,7 @@
 
 To define a command, define a class and inherit `Cli::Command`.
 
-```
+```crystal
 class Smile < Cli::Command
 end
 ```
