@@ -30,7 +30,7 @@ class Smile < Cli::Command
   end
 
   def run
-    puts "hello" if options.say_hello?
+    print "hello " if options.say_hello?
     puts ":)"
   end
 end
@@ -41,6 +41,5 @@ Smile.run %w(--say-hello)
 This prints:
 
 ```
-hello
-:)
+hello :)
 ```
