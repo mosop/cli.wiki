@@ -14,7 +14,7 @@ To run a command, define a `#run` method in your command class and call the `.ru
 ```crystal
 class Smile < Cli::Command
   def run
-    puts ":I"
+    puts ":)"
   end
 end
 
@@ -24,7 +24,7 @@ Main.run
 This prints:
 
 ```
-:I
+:)
 ```
 
 ### Passing Arguments
@@ -34,7 +34,7 @@ To pass argument to a command, call `.run` with arguments.
 ```crystal
 class Smile < Cli::Command
   def run
-    puts "#{args[0]} :I"
+    puts "#{args[0]} :)"
   end
 end
 
@@ -44,6 +44,6 @@ Main.run %w(hello)
 This prints:
 
 ```
-hello :I
+hello :)
 ```
 
