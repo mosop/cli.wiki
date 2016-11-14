@@ -4,6 +4,14 @@ Crystal CLI integrates its APIs with [optarg](https://gibhub.com/mosop/optarg). 
 
 Once you define a command class, the class automatically have an optarg's model class that is named *Options*. You can define options and arguments inside the Options class.
 
+```crystal
+class Smile < Cli::Command
+  class Options
+    bool "--say-hello"
+  end
+end
+```
+
 To access values, that are parsed by optarg, in a running context, use the following methods:
 
 * options
