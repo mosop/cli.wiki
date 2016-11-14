@@ -46,7 +46,7 @@ hello :)
 
 ### Accessing a Command Instance
 
-You can access a command instance in optarg's contextx with the `command` method.
+You can access a command instance in optarg's contexts with the `command` method.
 
 ```crystal
 class Smile < Cli::Command
