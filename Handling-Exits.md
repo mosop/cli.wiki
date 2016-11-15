@@ -4,7 +4,7 @@ Crystal CLI provides the following ways to exit a command.
 
 ### Normal Exits
 
-If `#run` normally returns, `.run` still returns 0.
+If `#run` normally returns, `.run` returns 0.
 
 ```crystal
 class Command < Cli::Command
@@ -15,7 +15,7 @@ end
 Command.run # => 0
 ```
 
-Even if `#run` returns other than 0, `.run` returns 0.
+Even if `#run` returns other than 0, `.run` still returns 0.
 
 ```crystal
 class Command < Cli::Command
