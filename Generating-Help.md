@@ -53,7 +53,7 @@ The help format has the following sections. Each section is aligned in the order
 * options
 * footer
 
-### Titling
+### Title
 
 By default, the title section is automatically generated. To explicitly specify a title, use the `Help.title` method.
 
