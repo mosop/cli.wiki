@@ -2,7 +2,7 @@
 
 Crystal CLI provides the following ways to exit a command.
 
-### Normal Exits
+### Normal Exit
 
 If `#run` normally returns, `.run` returns 0.
 
