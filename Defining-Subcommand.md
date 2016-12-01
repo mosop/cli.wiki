@@ -1,6 +1,6 @@
 A subcommand is a child command that is categorized under a specific namespace. For example, the `git` command has its several subcommands, `clone`, `commit`, `push`, etc.
 
-To create subcommands, define a supercommand class that inherits `Cli::Supercommand` and define subcommand command classes into the super command class
+To define subcommands, define a supercommand class that inherits `Cli::Supercommand` first. Then define subcommand classes into the super command class
 
 ```crystal
 class Git < Cli::Supercommand
