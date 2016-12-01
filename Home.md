@@ -1,4 +1,4 @@
-* [Code Samples](https://github.com/mosop/cli#code_samples
+* [Code Samples](https://github.com/mosop/cli#code_samples)
 * [[Basics]]
 * [[Parsing Options]]
 * [[Handling Exit]]
