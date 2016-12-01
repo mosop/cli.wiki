@@ -1,6 +1,9 @@
 * [[Basics]]
-* [[Parsing Options]]
-* [[Handling Exits]]
+* [[Parsing Options]] [WIP]
+* [[Handling Exits]] [WIP]
+* [[Bash Completion]]
+
+[WIP]
 
 ## Defining Subcommands
 
