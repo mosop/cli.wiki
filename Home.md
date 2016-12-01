@@ -1,6 +1,6 @@
 * [[Basics]]
 * [[Parsing Options]]
-* [[Handling Exits]]
+* [[Handling Exit]]
 * [[Bash Completion]]
 * [[Defining Subcommands]]
 * [[Generating Help]]
