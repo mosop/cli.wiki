@@ -42,6 +42,8 @@ Options:
 (C) 20XX mosop
 ```
 
+## Sections
+
 The help format has the following sections. Each section is aligned in the order.
 
 * title
@@ -51,7 +53,7 @@ The help format has the following sections. Each section is aligned in the order
 * options
 * footer
 
-## Titling
+### Titling
 
 By default, the title section is automatically generated. To explicitly specify a title, use the `Help.title` method.
 
@@ -73,7 +75,7 @@ end
 
 Note: The `command_name` method belongs to the `CommandBase` class, not the `Help` class.
 
-### Unparsed Arguments
+#### Unparsed Arguments
 
 You may make a command that has arguments unparsed. For example, "exec" command internally executes another command and passes unparsed arguments to the other command. If you still need to display unparsed arguments in a title, use the `Help.unparsed_args` method.
 
@@ -129,7 +131,7 @@ class Dependency < Cli::Command
 end
 ```
 
-## Subcommands
+### Subcommands
 
 The *subcommands* section is appeared only if a command is a supercommand.
 
@@ -178,7 +180,7 @@ Cake.run %w(--help)
 #   -h, --help  show this help
 ```
 
-## Arguments and Options
+### Arguments and Options
 
 The arguments and options sections are automatically generated from information defined.
 
