@@ -2,6 +2,6 @@
 * [[Parsing Options]]
 * [[Handling Exits]]
 * [[Bash Completion]]
-* [[Defining Subcommand]]
+* [[Defining Subcommands]]
 * [[Generating Help]]
 * [[Versioning Commands]]
