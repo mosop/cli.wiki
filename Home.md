@@ -1,6 +1,6 @@
 * [[Basics]]
-* [[Parsing Options]] [WIP]
-* [[Handling Exits]] [WIP]
+* [[Parsing Options]]
+* [[Handling Exits]]
 * [[Bash Completion]]
 
 [WIP]
