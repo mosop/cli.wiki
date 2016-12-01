@@ -2,7 +2,7 @@
 
 Crystal CLI provides the following ways to exit a command.
 
-### Normal Exit
+### Normal
 
 If `#run` normally returns, `.run` returns 0.
 
@@ -27,7 +27,7 @@ end
 Command.run # => 0
 ```
 
-### Exceptional Exits
+### Exceptional
 
 If you raises an exception in a running context, Crystal CLI automatically rescues the exception only if the exception is one of the following types:
 
