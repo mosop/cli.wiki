@@ -5,6 +5,8 @@ Supported Shell Environments:
 * bash
 * zsh
 
+## Generating Scripts
+
 To generate a script, use the generate_xxx_completion method of a command class.
 
 ```crystal
