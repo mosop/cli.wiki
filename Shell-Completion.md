@@ -69,10 +69,8 @@ An example output:
 
 ```sh
 $ horoscope --star
-aries       leo         sagittarius
-taurus      virgo       capricorn
-gemini      libra       aquarius
-cancer      scorpio     pisces
+aries        gemini       leo          libra        sagittarius  aquarius
+taurus       cancer       virgo        scorpio      capricorn    pisces
 $ horoscope --star a
 aries  aquarius
 ```
