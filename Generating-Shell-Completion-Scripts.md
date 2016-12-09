@@ -5,7 +5,7 @@ Supported Shell Environments:
 * bash
 * zsh
 
-## Bash Completion
+## Bash
 
 For bash, use the generate_bash_completion method of command classes.
 
@@ -22,7 +22,7 @@ puts TicketToRide.generate_bash_completion # prints a script
 
 See [Gist](https://gist.github.com/mosop/9cb319d610ea56e2c874f8bab92fa63a).
 
-## Zsh Completion
+## Zsh
 
 For zsh, use the generate_bash_completion method of command classes.
 
