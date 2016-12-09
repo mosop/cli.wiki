@@ -44,7 +44,7 @@ The method types are:
 
 ### Word-List
 
-It replies specified strings as completions.
+It replies specified word strings as completions.
 
 ```crystal
 class Horoscope < Cli::Command
