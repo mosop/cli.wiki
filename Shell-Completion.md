@@ -16,5 +16,9 @@ puts TicketToRide.generate_bash_completion # prints a script
 * bash
 * zsh
 
+See the sample Gists:
 
-See [the sample Gist](https://gist.github.com/mosop/9cb319d610ea56e2c874f8bab92fa63a).
+* [bash](https://gist.github.com/mosop/9cb319d610ea56e2c874f8bab92fa63a)
+* zsh
+  * [script](https://gist.github.com/mosop/a60d1e0764efed5ffe324a957ddfb073)
+  * [function](https://gist.github.com/mosop/71cceb29a86931ef17a0fea766980f8c)
