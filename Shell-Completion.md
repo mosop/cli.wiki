@@ -47,7 +47,7 @@ The method types are:
 It replies specified strings as completions.
 
 ```crystal
-class Horoscope
+class Horoscope < Cli::Command
   string "--star", completion: %w(
     aries
     taurus
