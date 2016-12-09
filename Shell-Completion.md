@@ -1,11 +1,11 @@
+## Generating Shell Completion Scripts
+
 Every command can automatically generate its shell completion script.
 
-Supported Shell Environments:
+The supported shell environments are:
 
 * bash
 * zsh
-
-## Generating Scripts
 
 To generate a script, use the generate_xxx_completion method of a command class.
 
