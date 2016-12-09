@@ -65,8 +65,15 @@ class Horoscope
 end
 ```
 
+An example output:
+
 ```sh
-$ horoscope a
+$ horoscope --star
+aries       leo         sagittarius
+taurus      virgo       capricorn
+gemini      libra       aquarius
+cancer      scorpio     pisces
+$ horoscope --star a
 aries  aquarius
 ```
 
