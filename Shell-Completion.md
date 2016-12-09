@@ -34,7 +34,7 @@ TicketToRide.generate_zsh_completion(functional: false)
 
 ## Setting Completion Methods
 
-You can set a special completion method to each item of options.
+You can set a special completion method to each command line option/argument.
 
 The method types are:
 
@@ -44,16 +44,33 @@ The method types are:
 
 ### Word-List
 
+It replies specified strings as completions.
+
 ```crystal
-class 
+class Horoscope
+  string "--star", completion: %w(
+    aries
+    taurus
+    gemini
+    cancer
+    leo
+    virgo
+    libra
+    scorpio
+    sagittarius
+    capricorn
+    aquarius
+    pisces
+  )
+end
 ```
 
+```sh
+$ horoscope a
+aries  aquarius
+```
 
-
-
-
-
-
+[WIP]
 
 ### Emulating the Bash's Actions (Experimental)
 
