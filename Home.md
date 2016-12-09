@@ -5,5 +5,4 @@
 * [[Defining Subcommands]]
 * [[Generating Help]]
 * [[Versioning Commands]]
-* [[Generating Shell Completion]]
-* [[Defining Shell Completion]]
+* [[Shell Completion]]
