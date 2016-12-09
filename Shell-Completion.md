@@ -5,7 +5,7 @@ Supported Shell Environments:
 * bash
 * zsh
 
-To generate scripts, use the generate_xxx_completion method of command classes.
+To generate a script, use the generate_xxx_completion method of a command class.
 
 ```crystal
 class TicketToRide < Cli::Command
