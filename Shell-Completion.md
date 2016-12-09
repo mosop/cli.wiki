@@ -1,4 +1,4 @@
-Every command can automatically generate a shell completion script.
+Every command can automatically generate its shell completion script.
 
 Supported Shell Environments:
 
