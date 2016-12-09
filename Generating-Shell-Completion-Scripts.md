@@ -47,3 +47,6 @@ By default, generate_zsh_completion returns a script used as a zsh function. To 
 TicketToRide.generate_zsh_completion(functional: false)
 ```
 
+### Emulating Bash Action (Experimental)
+
+Crystal CLI supports the bash's native completion actions, the -A option of the compgen command. For zsh, Crystal CLI emulates the behavior by the zsh dependent code.
