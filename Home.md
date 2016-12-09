@@ -2,7 +2,7 @@
 * [[Basics]]
 * [[Parsing Options]]
 * [[Handling Exit]]
-* [[Bash Completion]]
 * [[Defining Subcommands]]
 * [[Generating Help]]
 * [[Versioning Commands]]
+* [[Shell Completion]]
