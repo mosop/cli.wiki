@@ -1,4 +1,4 @@
-## Generating Shell Completion Scripts
+## Generating Completion Scripts
 
 Every command can automatically generate its shell completion script.
 
