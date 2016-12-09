@@ -32,6 +32,29 @@ By default, generate_zsh_completion returns a script used as a zsh function. To 
 TicketToRide.generate_zsh_completion(functional: false)
 ```
 
+## Setting Completion Methods
+
+You can set a special completion method to each item of options.
+
+The method types are:
+
+* word-list
+* action
+* command
+
+### Word-List
+
+```crystal
+class 
+```
+
+
+
+
+
+
+
+
 ### Emulating the Bash's Actions (Experimental)
 
 Crystal CLI supports the bash's native completion actions, the -A option of the compgen command. For zsh, Crystal CLI emulates the behavior by the zsh dependent code.
