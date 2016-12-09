@@ -28,7 +28,7 @@ See [the gist for bash](https://gist.github.com/mosop/9cb319d610ea56e2c874f8bab9
 
 By default, generate_zsh_completion returns a script used as a zsh function. To generate a script that can be sourced, set the functional option to false.
 
-```
+```crystal
 TicketToRide.generate_zsh_completion(functional: false)
 ```
 
