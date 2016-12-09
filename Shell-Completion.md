@@ -5,7 +5,7 @@ Supported Shell Environments:
 * bash
 * zsh
 
-For bash, use the generate_bash_completion method of command classes.
+For bash, use the generate_bash_completion method of command classes. Or, for zsh, use the generate_bash_completion method.
 
 ```crystal
 class TicketToRide < Cli::Command
@@ -16,20 +16,11 @@ class TicketToRide < Cli::Command
 end
 
 puts TicketToRide.generate_bash_completion # prints a script
-```
-
-See [Gist](https://gist.github.com/mosop/9cb319d610ea56e2c874f8bab92fa63a).
-
-Or, for zsh, 
-## Zsh
-
-For zsh, use the generate_bash_completion method.
-
-```crystal
+# or
 puts TicketToRide.generate_zsh_completion # prints a script
 ```
 
-See [Gist](https://gist.github.com/mosop/9cb319d610ea56e2c874f8bab92fa63a).
+See [the gist for bash](https://gist.github.com/mosop/9cb319d610ea56e2c874f8bab92fa63a) and [the gist for zsh](https://gist.github.com/mosop/9cb319d610ea56e2c874f8bab92fa63a).
 
 ### Zsh: Function vs Sourced Script
 
