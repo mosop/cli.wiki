@@ -129,7 +129,7 @@ For more information the compgen's -A option, see [the Bash's manual](https://ww
 
 #### Emulating the Action on Zsh (Experimental)
 
-For Zsh, Crystal CLI emulates the compgen command by the environment-dependent code.
+For Zsh, a generated script emulates the compgen command by the environment-dependent code.
 
 ### Command
 
