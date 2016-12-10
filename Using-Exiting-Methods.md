@@ -23,7 +23,7 @@ Output:
 
 ```sh
 $ mytrue
-$ echo %?
+$ echo $?
 0
 ```
 
