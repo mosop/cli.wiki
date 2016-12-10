@@ -20,7 +20,7 @@ The exit code of this compiled program depends on the Crystal compiler.
 
 ### Explicit Exit
 
-If an exiting method, such as #exit!, is called in a running context, an Cli::Exit exception is raised. The exception is automatically rescued in the .run method and the standard exit method is called with setting the status to a specified code. 
+If an exiting method, such as #exit!, is called in a running context, an Cli::Exit exception is raised. The exception is automatically rescued and the standard exit method is called with setting the status to a specified code. 
 
 ```crystal
 class Command < Cli::Command
@@ -31,6 +31,15 @@ end
 
 Command.run # exits the program with 1 as an exit code
 ```
+
+### Parsing Error
+
+If an Optarg::ParserError exception is raised in a running context, the exception is automatically rescued and converted to a new Cli::Exit exception. Then the newly created exception is raised and automatically rescued again.
+
+The attributes of the created exception are set as the following:
+
+* exit_code: 1
+* message: The message of the source ParserError with the command's help message (Only if not disabled)
 
 ### Exception
 
