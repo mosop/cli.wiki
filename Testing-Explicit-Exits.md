@@ -68,6 +68,7 @@ Failures:
          expected:
            :)
          got:
+           :(
 
      # test.cr:17
 
