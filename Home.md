@@ -7,3 +7,4 @@
 * [[Formatting Help Messages]]
 * [[Versioning Commands]]
 * [[Shell Completion]]
+* [[Testing Commands]]
