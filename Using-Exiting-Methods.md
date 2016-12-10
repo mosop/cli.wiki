@@ -27,7 +27,7 @@ $ echo $?
 0
 ```
 
-exit! internally calls the standard `exit` method. So, you can make a combination of exit! and `at_exit` handlers.
+exit! internally calls the standard `exit` method. So, you can make a combination with `at_exit` handlers.
 
 ```crystal
 class FinallySmile < Cli::Command
