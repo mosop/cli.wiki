@@ -147,23 +147,21 @@ class Cake < Cli::Supercommand
     help
   end
 
-  module Commands
-    class Strawberry < Cli::Command
-      class Help
-        caption "made with Sachinoka strawberry"
-      end
+  class Strawberry < Cli::Command
+    class Help
+      caption "made with Sachinoka strawberry"
     end
+  end
 
-    class Cheese < Cli::Command
-      class Help
-        caption "New York-style"
-      end
+  class Cheese < Cli::Command
+    class Help
+      caption "New York-style"
     end
+  end
 
-    class Chocolat < Cli::Command
-      class Help
-        caption "winter only"
-      end
+  class Chocolat < Cli::Command
+    class Help
+      caption "winter only"
     end
   end
 end
