@@ -77,7 +77,7 @@ aries  aquarius
 
 ### Action
 
-A Symbol value that is set as the -A option on calling the Bash's compgen command. For the available tyeps, see [the Bash's manual](https://www.gnu.org/software/bash/manual/html_node/Programmable-Completion-Builtins.html).
+A Symbol value that is set as the -A option of the Bash's compgen command. For the available types, see [the Bash's manual](https://www.gnu.org/software/bash/manual/html_node/Programmable-Completion-Builtins.html).
 
 ```crystal
 class Myexec < Cli::Command
