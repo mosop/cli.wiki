@@ -11,7 +11,7 @@ class Smiley < Cli::Command
   end
 end
 
-Smiley # => ":)"
+Smiley.run # => ":)"
 ```
 
 The exit code of this compiled program depends on the Crystal compiler.
