@@ -52,7 +52,7 @@ class Angel < Cli::Command
   end
 end
 
-Command.run %w()
+Command.run ARGV
 ```
 
 Output:
