@@ -4,6 +4,6 @@
 * [[The Exit Ways]]
 * [[Using Exiting Methods]]
 * [[Defining Subcommands]]
-* [[Generating Help]]
+* [[Formatting Help Messages]]
 * [[Versioning Commands]]
 * [[Shell Completion]]
