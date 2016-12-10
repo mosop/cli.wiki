@@ -1,0 +1,81 @@
+Crystal CLI provides a way to test explicit exits without building individual binary executables.
+
+If the CYRSTAL_CLI_ENV environment variable is set to `test`, the exit! method does not actually exits. Instead, it returns a Cli::Exit exception. You can get informational values from the exception and test the values.
+
+A Cli::Exit object has the following methods:
+
+* success? : tests if an exit code is 0
+* error? : tests if an exit code is other than 0
+* message : returns an output message
+* code : returns an exit code
+
+```crystal
+require "cli"
+
+ENV["CRYSTAL_CLI_ENV"] = "test"
+
+class Smiley < Cli::Command
+  def run
+    exit! ":)"
+  end
+end
+
+exit = Smiley.run
+exit.success? # true
+exit.error? # false
+exit.message # :)
+exit.code # 0
+```
+
+## Spec Helper
+
+Cli::Spec::Helper provides a matcher for testing explicit exits with crystal spec.
+
+```crystal
+require "spec"
+require "cli"
+require "cli/spec"
+
+ENV["CRYSTAL_CLI_ENV"] = "test"
+
+class Smiley < Cli::Command
+  def run
+    error! ":("
+  end
+end
+
+module SmileySpec
+  include Cli::Spec::Helper
+
+  it "works" do
+    Smiley.run.should exit_command(output: ":)")
+  end
+end
+```
+
+Output:
+
+```
+F
+
+Failures:
+
+  1) works
+     Failure/Error: Smiley.run.should exit_command(output: ":)")
+
+       Unmatched output.
+         expected:
+           :)
+         got:
+
+     # test.cr:17
+
+Finished in 1.49 milliseconds
+1 examples, 1 failures, 0 errors, 0 pending
+```
+
+The exit command has the following named arguments:
+
+* output: A String or Regex value that is an expected output message. If nil or not specified, the test is omitted.
+* error: A String or Regex value that is an expected error output message. If nil or not specified, the test is omitted.
+* code: An Int32 value that is an expected exit code. If nil or not specified, the test is omitted.
