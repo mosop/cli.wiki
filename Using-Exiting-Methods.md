@@ -9,7 +9,7 @@ To invoke an *explicit exit*, use one of the exiting methods:
 
 The exit! method is a general way to invoke an explicit exit.
 
-#### Without Arguments
+### With No Argument
 
 Without arguments, exit! simply exits the command. The exit code is set to 0.
 
@@ -31,7 +31,7 @@ $ echo $?
 0
 ```
 
-#### With an Error
+### With an Error
 
 If the error option is true, the exit code is set to 1.
 
@@ -53,7 +53,7 @@ $ echo $?
 1
 ```
 
-#### With an Exit Code
+### With an Exit Code
 
 You can specify the exit code.
 
@@ -63,18 +63,26 @@ class Myfalse < Cli::Command
     exit! code: 1
   end
 end
-
-Myfalse.run
 ```
 
-#### With a Message
+### With a Message
 
 You can specify a message text that is printed before a command exits.
 
 ```crystal
 class Bye < Cli::Command
   def run
-    exit! message: "bye :)" # or simply exit! "bye :)"
+    exit! message: "bye :)"
+  end
+end
+```
+
+Or simply:
+
+```crystal
+class Bye < Cli::Command
+  def run
+    exit! "bye :)"
   end
 end
 ```
@@ -89,9 +97,9 @@ class DontSayGoodbye < Cli::Command
 
   def run
     if /bye/ =~ args.greeting
-      exit! ":(", code: 1 # STDERR
+      exit! ":(", code: 1 # to STDERR
     else
-      exit! ":)" # STDOUT
+      exit! ":)" # to STDOUT
     end
   end
 end
@@ -99,7 +107,7 @@ end
 
 ### With Help
 
-If the help option is true, the command's help message text is concatenated to the output message.
+If the help option is true, the command's help message is concatenated to the output message.
 
 ```crystal
 class TheFriday < Cli::Command
@@ -109,8 +117,12 @@ class TheFriday < Cli::Command
     EOS
   end
 
-  class Options
-    exit! "YOU DO IT!!!", help: true, error: true if Time.now.day == 13 && Time.now.friday?
+  def the_friday?
+    Time.now.day == 13 && Time.now.friday?
+  end
+
+  def run
+    exit! "YOU DO IT!!!", help: true, error: true if the_friday?
   end
 end
 ```
@@ -125,7 +137,7 @@ the-friday
 Don't execute it on Friday the 13th.
 ```
 
-#### With at_exit Handlers
+### With at_exit Handlers
 
 exit! internally calls the standard `exit` method. So you can make a combination of exit! and `at_exit` handlers.
 
@@ -148,6 +160,41 @@ Output:
 $ finally-smile
 :(
 :)
+```
+
+## error!
+
+The error! method is similar to exit!, however the error option is true as default.
+
+These lines are equivalent:
+
+```crystal
+exit! error: true
+exit! code: 1
+error!
+error! code: 1
+```
+
+## help!
+
+The help! method is similar to exit!, however the help option is true as default.
+
+If a message is specified, the error option is true by default. So,
+
+```crystal
+help! "bye!"
+```
+
+is equivalent to
+
+```crystal
+exit! "bye!", help: true, error: true
+```
+
+not
+
+```crystal
+exit! "bye!", help: true
 ```
 
 [WIP]
