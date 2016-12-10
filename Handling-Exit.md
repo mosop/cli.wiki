@@ -66,7 +66,7 @@ Arguments:
 
 ### Disabling Help on Parsing Error
 
-To disable a help message on parsing error, call the disable_help_on_parsing_error! method for each command.
+To disable a help message on parsing error, call the disable_help_on_parsing_error! method.
 
 ```crystal
 class Angel < Cli::Command
@@ -101,86 +101,4 @@ class Command < Cli::Command
 end
 
 Command.run # => exits the program with raising the error
-```
-
-[WIP]
-
-### help!
-
-```crystal
-class Command < Cli::Command
-  def run
-    help!
-  end
-end
-
-Command.run # => 0
-```
-
-This command just ends after printing its help message. `Command.run` returns 0.
-
-To print a message to STDERR and exit with an error code, use `:error` option.
-
-```crystal
-help! error: true
-```
-
-If the `:error` option is true, `run` method returns 1. To specify a number, use the `:code` option.
-
-```crystal
-help! code: 22
-```
-
-You can also let a command exit with an additional message:
-
-```crystal
-help! message: "You passed an illegal option! See help!"
-```
-
-Or simply:
-
-```crystal
-help! "You passed an illegal option! See help!"
-```
-
-Calling `help!` with the `:message` argument implies that the `:error` option is true. To exit normally, set false to `:error`.
-
-### exit! and error!
-
-`exit!` is more general purpose than `help!`.
-
-```crystal
-class Command < Cli::Command
-  def run
-    exit!
-  end
-end
-
-Command.run # => 0
-```
-
-It just ends and returns 0 without a message.
-
-To print a message:
-
-```crystal
-exit! "bye."
-```
-
-Or more variations:
-
-```crystal
-exit! help: true # equivalent to help!
-exit! error: true # returns 1 as an exit code
-exit! "message", error: true, help: true # equivalent to help!("message")
-```
-
-`error!` is similar to `exit!`, but the `:error` option is true as default.
-
-```crystal
-error! # ends with 1 as an exit code
-error! "message" # equivalent to exit!("message", error: true)
-error! code: 22 # specifies exit code
-error! help: true # equivalent to help!(error: true)
-error! "message", help: true # equivalent to help!("message")
 ```
