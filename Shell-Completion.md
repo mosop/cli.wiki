@@ -91,7 +91,7 @@ An output example:
 $ myexec
 Display all 2097 possibilities? (y or n)
 $ myexec cr
-crenv  cron  crontab  crystalg
+crenv    cron     crontab  crystal
 ```
 
 #### Emulating the Bash's Action on Zsh (Experimental)
