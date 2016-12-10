@@ -65,7 +65,7 @@ class Horoscope < Cli::Command
 end
 ```
 
-An example output:
+An output example:
 
 ```sh
 $ horoscope --star
@@ -141,7 +141,7 @@ class RunCrystal < Cli::Command
 end
 ```
 
-An output sample:
+An output example:
 
 ```sh
 $ run-crystal
