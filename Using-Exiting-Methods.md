@@ -11,7 +11,7 @@ The exit! method is a general way to invoke an explicit exit.
 
 #### Without Arguments
 
-Without arguments, exit! simply exits the command. The exit code will be 0.
+Without arguments, exit! simply exits the command. The exit code is set to 0.
 
 ```crystal
 class Mytrue < Cli::Command
@@ -63,22 +63,42 @@ You can specify the exit code.
 ```
 class Myfalse < Cli::Command
   def run
-    exit! code: 99
+    exit! code: 1
   end
 end
 
 Myfalse.run
 ```
 
-Output:
+#### With a Message
 
-```sh
-$ myfalse
-$ echo $?
-99
+You can specify a message that is printed before a command exits.
+
+```crystal
+class Bye < Cli::Command
+  def run
+    exit! message: "bye :)" # or simply exit! "bye :)"
+  end
+end
 ```
 
-[WIP]
+If a specified exit code is other than 0, the message is printed to STDERR.
+
+```crystal
+class DontSayGoodbye < Cli::Command
+  class Options
+    string "greeting"
+  end
+
+  def run
+    if /bye/ =~ options.greeting
+      exit! ":(", code: 1
+    else
+      exit! ":)"
+    end
+  end
+end
+```
 
 ### help!
 
