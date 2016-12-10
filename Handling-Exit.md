@@ -36,7 +36,7 @@ Command.run # exits the program with 1 as an exit code
 
 If an Optarg::ParserError exception is raised in a running context, the exception is automatically rescued and converted to a new Cli::Exit exception. Then the newly created exception is raised and automatically rescued again.
 
-The attributes of the created exception are set as:
+The attributes of the created exception are set to:
 
 * exit code: 1
 * error message: the source ParserError's message with the command's help message (if not disabled)
