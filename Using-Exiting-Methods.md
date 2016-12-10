@@ -31,29 +31,26 @@ $ echo $?
 0
 ```
 
-#### With at_exit Handlers
+#### With an Error
 
-exit! internally calls the standard `exit` method. So, you can make a combination with `at_exit` handlers.
+If the error option is true, the exit code is set to 1.
 
 ```crystal
-class FinallySmile < Cli::Command
+class Myfalse < Cli::Command
   def run
-    puts ":("
-    exit!
+    exit! error: true
   end
 end
 
-at_exit { puts ":)" }
-
-FinallySmile.run
+Myfalse.run
 ```
 
 Output:
 
 ```sh
-$ finally-smile
-:(
-:)
+$ myfalse
+$ echo $?
+1
 ```
 
 #### With an Exit Code
@@ -99,6 +96,61 @@ class DontSayGoodbye < Cli::Command
   end
 end
 ```
+
+### With Help
+
+If the help option is true, the command's help message text is concatenated to the output message.
+
+```crystal
+class TheFriday < Cli::Command
+  class Help
+    header <<-EOS
+    Don't execute it on Friday the 13th.
+    EOS
+  end
+
+  class Options
+    exit! "YOU DO IT!!!", help: true, error: true if Time.now.day == 13 && Time.now.friday?
+  end
+end
+```
+
+STDERR may be written:
+
+```
+YOU DO IT!!!
+
+the-friday
+
+Don't execute it on Friday the 13th.
+```
+
+#### With at_exit Handlers
+
+exit! internally calls the standard `exit` method. So you can make a combination of exit! and `at_exit` handlers.
+
+```crystal
+class FinallySmile < Cli::Command
+  def run
+    puts ":("
+    exit!
+  end
+end
+
+at_exit { puts ":)" }
+
+FinallySmile.run
+```
+
+Output:
+
+```sh
+$ finally-smile
+:(
+:)
+```
+
+[WIP]
 
 ### help!
 
