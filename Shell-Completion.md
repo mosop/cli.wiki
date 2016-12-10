@@ -34,7 +34,7 @@ TicketToRide.generate_zsh_completion(functional: false)
 
 ## Setting Completion Methods
 
-You can set a special completion method to each command line option/argument.
+You can set a completion method to each command line option/argument.
 
 The method types are:
 
@@ -44,7 +44,7 @@ The method types are:
 
 ### Word-List
 
-It replies specified word strings as completions.
+An Array(String) value that replies word strings as completions.
 
 ```crystal
 class Horoscope < Cli::Command
@@ -75,8 +75,25 @@ $ horoscope --star a
 aries  aquarius
 ```
 
-[WIP]
+### Action
 
-### Emulating the Bash's Actions (Experimental)
+A Symbol value that is set as the -A option on calling the Bash's compgen command. For the available tyeps, see [the Bash's manual](https://www.gnu.org/software/bash/manual/html_node/Programmable-Completion-Builtins.html).
 
-Crystal CLI supports the bash's native completion actions, the -A option of the compgen command. For zsh, Crystal CLI emulates the behavior by the zsh dependent code.
+```crystal
+class Myexec < Cli::Command
+  arg "command_name", completion: :command
+end
+```
+
+An output example:
+
+```sh
+$ myexec
+Display all 2097 possibilities? (y or n)
+$ myexec cr
+crenv  cron  crontab  crystalg
+```
+
+#### Emulating the Bash's Action on Zsh (Experimental)
+
+For zsh, Crystal CLI emulates the compgen command by the zsh dependent code.
