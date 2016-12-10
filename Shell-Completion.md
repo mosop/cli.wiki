@@ -77,7 +77,7 @@ aries  aquarius
 
 #### Inclusion Validations
 
-If an inclusion or element inclusion validation is specified, the expected values are used as a word-list. If both the complete and the any_of/any_item_of option are specified, the complete option is prioritized.
+If an inclusion or element inclusion validation is specified, the expected values are implicitly used as a word-list. If both the complete and the any_of/any_item_of option are specified, the complete option is prioritized.
 
 ### Action
 
