@@ -7,6 +7,25 @@ To invoke an *explicit exit*, use one of the exiting methods:
 
 ## exit!
 
+The exit! method is the general way to invoke an explicit exit.
+
+```crystal
+class Mytrue < Cli::Command
+  def run
+    exit!
+  end
+end
+
+Mytrue.run ARGV
+```
+
+Output:
+
+```sh
+$ mytrue
+$ echo %?
+0
+```
 
 [WIP]
 
