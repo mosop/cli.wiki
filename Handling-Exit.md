@@ -37,7 +37,7 @@ If an Optarg::ParserError exception is raised in a running context, the exceptio
 The attributes of the created exception are set to:
 
 * exit code: 1
-* error message: the source ParserError's message with the command's help message (if not disabled)
+* error message: the parsing error message with the command's help message
 
 ```crystal
 class Angel < Cli::Command
