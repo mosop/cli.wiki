@@ -1,9 +1,12 @@
-The exiting methods are:
+To invoke an *explicit exit*, use one of the exiting methods:
 
 * exit!
 * error!
 * help!
 * version!
+
+## exit!
+
 
 [WIP]
 
