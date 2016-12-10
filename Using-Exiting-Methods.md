@@ -7,6 +7,8 @@ To invoke an *explicit exit*, use one of the exiting methods:
 
 ## exit!
 
+#### With No Arguments
+
 The exit! method is a general way to invoke an explicit exit.
 
 ```crystal
@@ -26,6 +28,8 @@ $ mytrue
 $ echo $?
 0
 ```
+
+#### With at_exit Handlers
 
 exit! internally calls the standard `exit` method. So, you can make a combination with `at_exit` handlers.
 
