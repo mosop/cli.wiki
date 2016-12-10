@@ -2,7 +2,7 @@
 * [[Basics]]
 * [[Parsing Options]]
 * [[The Exit Ways]]
-* [[Using Exiting Methods]]
+* [[Invoking Explicit Exit]]
 * [[Defining Subcommands]]
 * [[Formatting Help Messages]]
 * [[Versioning Commands]]
