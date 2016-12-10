@@ -96,7 +96,7 @@ Parser Error: The SMILE argument is required.
 
 ## Exception
 
-If you raises an exception in a running context, the exception is automatically rescued only if the exception is one of the following types:
+If an exception is raised in a running context, the exception is automatically rescued only if the exception is one of the following types:
 
 * Cli::Exit
 * Optarg::ParserError
