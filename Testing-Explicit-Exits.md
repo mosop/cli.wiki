@@ -55,7 +55,8 @@ end
 
 Output:
 
-```
+```sh
+$ crystal spec test.cr
 F
 
 Failures:
