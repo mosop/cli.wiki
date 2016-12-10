@@ -75,6 +75,10 @@ $ horoscope --star a
 aries  aquarius
 ```
 
+#### From Inclusion Validations
+
+If an inclusion or element inclusion validation is specified, the expected values are used as a word-list. If both the complete and the any_of/any_item_of option are specified, the complete option is prioritized.
+
 ### Action
 
 A Symbol value that is set as an -A option of the Bash's compgen command.
