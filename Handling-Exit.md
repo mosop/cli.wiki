@@ -1,8 +1,6 @@
-## The Ways to Exit
-
 Crystal CLI provides the following ways to exit a command.
 
-### Normal Return
+## Normal Return
 
 If `#run` normally returns, `.run` directly returns the #run's return value.
 
@@ -18,7 +16,7 @@ Smiley # => ":)"
 
 The exit code of this compiled program depends on the Crystal compiler.
 
-### Explicit Exit
+## Explicit Exit
 
 If an exiting method, such as #exit!, is called in a running context, an Cli::Exit exception is raised. The exception is automatically rescued and the standard exit method is called with setting the status to a specified code. 
 
@@ -32,7 +30,7 @@ end
 Error.run # exits the program with 1 as an exit code
 ```
 
-### Parsing Error
+## Parsing Error
 
 If an Optarg::ParserError exception is raised in a running context, the exception is automatically rescued and converted to a new Cli::Exit exception. Then the newly created exception is raised and automatically rescued again.
 
@@ -66,7 +64,7 @@ Arguments:
   SMILE  something smiley
 ```
 
-#### Disabling Help on a Parsing Error
+### Disabling Help on a Parsing Error
 
 To disable a help message on a parsing error, use the disable_help_on_parsing_error! method.
 
@@ -86,7 +84,7 @@ end
 Command.run %w() # only prints "Parser Error: The SMILE argument is required."
 ```
 
-### Exception
+## Exception
 
 If you raises an exception in a running context, the exception is automatically rescued only if the exception is one of the following types:
 
