@@ -92,9 +92,9 @@ class DontSayGoodbye < Cli::Command
 
   def run
     if /bye/ =~ options.greeting
-      exit! ":(", code: 1
+      exit! ":(", code: 1 # STDERR
     else
-      exit! ":)"
+      exit! ":)" # STDOUT
     end
   end
 end
