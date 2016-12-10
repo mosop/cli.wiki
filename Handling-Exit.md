@@ -41,6 +41,27 @@ The attributes of the created exception are set to:
 * exit code: 1
 * error message: the source ParserError's message with the command's help message (if not disabled)
 
+```crystal
+class Angel < Cli::Command
+  class Options
+    arg "smile", required: true, desc: ":)"
+  end
+end
+
+Command.run %w() # exits the program with 1 as an exit code
+```
+
+This prints to the standard error output:
+
+```
+Parser Error: The SMILE argument is required.
+
+angel SMILE
+
+Arguments:
+  SMILE  :)
+```
+
 ### Exception
 
 If you raises an exception in a running context, the exception is automatically rescued only if the exception is one of the following types:
