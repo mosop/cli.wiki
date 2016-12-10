@@ -40,7 +40,7 @@ ENV["CRYSTAL_CLI_ENV"] = "test"
 
 class Smiley < Cli::Command
   def run
-    error! ":("
+    exit! ":("
   end
 end
 
