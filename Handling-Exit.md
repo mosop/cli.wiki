@@ -7,13 +7,13 @@ Crystal CLI provides the following ways to exit a command.
 If `#run` normally returns, `.run` directly returns the #run's return value.
 
 ```crystal
-class Command < Cli::Command
+class Smiley < Cli::Command
   def run
     ":)"
   end
 end
 
-Command.run # => ":)"
+Smiley # => ":)"
 ```
 
 The exit code of this compiled program depends on the Crystal compiler.
@@ -23,13 +23,13 @@ The exit code of this compiled program depends on the Crystal compiler.
 If an exiting method, such as #exit!, is called in a running context, an Cli::Exit exception is raised. The exception is automatically rescued and the standard exit method is called with setting the status to a specified code. 
 
 ```crystal
-class Command < Cli::Command
+class Error < Cli::Command
   def run
     exit! code: 1
   end
 end
 
-Command.run # exits the program with 1 as an exit code
+Error.run # exits the program with 1 as an exit code
 ```
 
 ### Parsing Error
@@ -44,7 +44,11 @@ The attributes of the created exception are set to:
 ```crystal
 class Angel < Cli::Command
   class Options
-    arg "smile", required: true, desc: ":)"
+    arg "smile", required: true, desc: "something smiley"
+  end
+
+  def run
+    puts args.smile
   end
 end
 
@@ -59,7 +63,7 @@ Parser Error: The SMILE argument is required.
 angel SMILE
 
 Arguments:
-  SMILE  :)
+  SMILE  something smiley
 ```
 
 ### Exception
