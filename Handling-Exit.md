@@ -50,10 +50,10 @@ class Angel < Cli::Command
   end
 end
 
-Command.run %w() # exits the program with 1 as an exit code
+Command.run %w() # prints an error message to STDERR and exits the program with 1 as an exit code
 ```
 
-This prints to the standard error output:
+Output:
 
 ```
 Parser Error: The SMILE argument is required.
