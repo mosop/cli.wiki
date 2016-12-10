@@ -77,7 +77,7 @@ aries  aquarius
 
 ### Action
 
-A Symbol value that is set as the -A option of the Bash's compgen command.
+A Symbol value that is set as an -A option of the Bash's compgen command.
 
 The available types are:
 
