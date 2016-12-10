@@ -38,8 +38,8 @@ If an Optarg::ParserError exception is raised in a running context, the exceptio
 
 The attributes of the created exception are set as the following:
 
-* exit_code: 1
-* message: The message of the source ParserError with the command's help message (Only if not disabled)
+* exit code: 1
+* error message: The message of the source ParserError with the command's help message (Only if not disabled)
 
 ### Exception
 
