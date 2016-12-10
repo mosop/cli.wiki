@@ -64,9 +64,9 @@ Arguments:
   SMILE  something smiley
 ```
 
-### Disabling Help on a Parsing Error
+### Disabling Help on Parsing Error
 
-To disable a help message on a parsing error, use the disable_help_on_parsing_error! method.
+To disable a help message displaying on parsing error, use the disable_help_on_parsing_error! method.
 
 ```crystal
 class Angel < Cli::Command
