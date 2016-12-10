@@ -80,7 +80,7 @@ Note: The `command_name` method belongs to a command class, not the `Help` class
 You may make a command that has arguments unparsed. For example, "exec" command internally executes another command and passes unparsed arguments to the other command. If you still need to display unparsed arguments in a title, use the `Help.unparsed_args` method.
 
 ```crystal
-class Exec < Cli::Command
+class Myexec < Cli::Command
   class Options
     arg "command", required: true, stop: true, desc: "command name"
     help
@@ -91,13 +91,13 @@ class Exec < Cli::Command
   end
 end
 
-Command.run %w(-h)
+Myexec.run %w(-h)
 ```
 
 This prints:
 
 ```
-exec COMMAND [ARG1 ARG2 ...]
+myexec COMMAND [ARG1 ARG2 ...]
 
 Arguments:
   COMMAND  command name
