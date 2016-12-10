@@ -126,3 +126,39 @@ For more information the compgen's -A option, see [the Bash's manual](https://ww
 #### Emulating the Action on Zsh (Experimental)
 
 For Zsh, Crystal CLI emulates the compgen command by the environment-dependent code.
+
+### Command
+
+A String value that specfies a custom command execution.
+
+```crystal
+class RunCrystal < Cli::Command
+  arg "file", completion: "find src -regex '.*\.cr'"
+end
+```
+
+An output sample:
+
+```sh
+$ run-crystal
+src/cli/command.cr
+src/cli/command_base.cr
+src/cli/command_class.cr
+src/cli/exceptions.cr
+src/cli/help.cr
+src/cli/help_class.cr
+src/cli/helps/command.cr
+src/cli/helps/supercommand.cr
+src/cli/macros/__any_item_of.cr
+src/cli/macros/__any_of.cr
+src/cli/option_metadata.cr
+src/cli/option_model/dsl.cr
+src/cli/option_model.cr
+src/cli/option_model_definition_mixins/base.cr
+src/cli/option_model_definitions/subcommand.cr
+src/cli/option_value_metadata.cr
+src/cli/supercommand.cr
+src/cli/util/var.cr
+src/cli/version.cr
+src/cli.cr
+```
