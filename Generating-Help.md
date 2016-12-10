@@ -73,7 +73,7 @@ class Main < Cli::Command
 end
 ```
 
-Note: The `command_name` method belongs to the command class, not the `Help` class.
+Note: The `command_name` method belongs to a command class, not the `Help` class.
 
 #### Unparsed Arguments
 
