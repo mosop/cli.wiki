@@ -16,7 +16,7 @@ end
 Command.run # => ":)"
 ```
 
-The exit status of this compiled program depends on the Crystal compiler. (Probably 0)
+The exit code of this compiled program depends on the Crystal compiler.
 
 ### Normal
 
