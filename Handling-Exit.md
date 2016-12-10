@@ -43,7 +43,7 @@ The attributes of the created exception are set to:
 
 ### Exception
 
-If you raises an exception in a running context, Crystal CLI automatically rescues the exception only if the exception is one of the following types:
+If you raises an exception in a running context, the exception is automatically rescued only if the exception is one of the following types:
 
 * Cli::Exit
 * Optarg::ParserError
