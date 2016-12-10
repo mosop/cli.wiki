@@ -77,7 +77,34 @@ aries  aquarius
 
 ### Action
 
-A Symbol value that is set as the -A option of the Bash's compgen command. For the available types, see [the Bash's manual](https://www.gnu.org/software/bash/manual/html_node/Programmable-Completion-Builtins.html).
+A Symbol value that is set as the -A option of the Bash's compgen command.
+
+The available types are:
+
+* alias
+* arrayvar
+* binding
+* builtin
+* command
+* directory
+* disabled
+* enabled
+* export
+* file
+* function
+* group
+* helptopic
+* hostname
+* job
+* keyword
+* running
+* service
+* setopt
+* shopt
+* signal
+* stopped
+* user
+* variable
 
 ```crystal
 class Myexec < Cli::Command
@@ -94,6 +121,8 @@ $ myexec cr
 crenv    cron     crontab  crystal
 ```
 
+For more information the compgen's -A option, see [the Bash's manual](https://www.gnu.org/software/bash/manual/html_node/Programmable-Completion-Builtins.html).
+
 #### Emulating the Bash's Action on Zsh (Experimental)
 
-For zsh, Crystal CLI emulates the compgen command by the zsh dependent code.
+For Zsh, Crystal CLI emulates the compgen command by the environment-dependent code.
