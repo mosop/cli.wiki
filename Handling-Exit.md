@@ -16,7 +16,7 @@ end
 Command.run # => ":)"
 ```
 
-The return value of this compiled program depends on the Crystal compiler. (Probably 0)
+The exit status of this compiled program depends on the Crystal compiler. (Probably 0)
 
 ```crystal
 class Command < Cli::Command
