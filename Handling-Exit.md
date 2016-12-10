@@ -66,7 +66,7 @@ Arguments:
 
 ### Disabling Help on Parsing Error
 
-To disable a help message displaying on parsing error, use the disable_help_on_parsing_error! method.
+To disable a help message on parsing error, call the disable_help_on_parsing_error! method for each command.
 
 ```crystal
 class Angel < Cli::Command
