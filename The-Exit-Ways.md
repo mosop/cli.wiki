@@ -55,17 +55,18 @@ end
 Command.run %w()
 ```
 
-This prints an error message to STDERR and exits the program with 1 as an exit code.
-
 Output:
 
-```
+```sh
+$ angel
 Parser Error: The SMILE argument is required.
 
 angel SMILE
 
 Arguments:
   SMILE  something smiley
+$ echo $?
+1
 ```
 
 ### Disabling Help on Parsing Error
