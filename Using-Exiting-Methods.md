@@ -60,7 +60,7 @@ $ finally-smile
 
 You can specify the exit code.
 
-```
+```crystal
 class Myfalse < Cli::Command
   def run
     exit! code: 1
@@ -72,7 +72,7 @@ Myfalse.run
 
 #### With a Message
 
-You can specify a message that is printed before a command exits.
+You can specify a message text that is printed before a command exits.
 
 ```crystal
 class Bye < Cli::Command
@@ -87,11 +87,11 @@ If a specified exit code is other than 0, the message is printed to STDERR.
 ```crystal
 class DontSayGoodbye < Cli::Command
   class Options
-    string "greeting"
+    arg "greeting"
   end
 
   def run
-    if /bye/ =~ options.greeting
+    if /bye/ =~ args.greeting
       exit! ":(", code: 1 # STDERR
     else
       exit! ":)" # STDOUT
