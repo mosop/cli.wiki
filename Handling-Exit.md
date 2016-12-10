@@ -66,6 +66,26 @@ Arguments:
   SMILE  something smiley
 ```
 
+#### Disabling Help on a Parsing Error
+
+To disable a help message on a parsing error, use the disable_help_on_parsing_error! method.
+
+```crystal
+class Angel < Cli::Command
+  disable_help_on_parsing_error!
+
+  class Options
+    arg "smile", required: true, desc: "something smiley"
+  end
+
+  def run
+    puts args.smile
+  end
+end
+
+Command.run %w() # only prints "Parser Error: The SMILE argument is required."
+```
+
 ### Exception
 
 If you raises an exception in a running context, the exception is automatically rescued only if the exception is one of the following types:
@@ -165,47 +185,4 @@ error! "message" # equivalent to exit!("message", error: true)
 error! code: 22 # specifies exit code
 error! help: true # equivalent to help!(error: true)
 error! "message", help: true # equivalent to help!("message")
-```
-
-### Displaying Help on Parsing Error
-
-If a parsing error occurs, a help message automatically will be displayed.
-
-```crystal
-class Bookmark < Cli::Command
-  class Options
-    arg "url", required: true, desc: "a URL to be bookmarked"
-  end
-end
-
-Command.run
-```
-
-This prints:
-
-```
-Parsing Error: The URL argument is required.
-
-bookmark URL
-
-Arguments:
-  URL  a URL to be bookmarked
-```
-
-If you want to disable the feature, use the `CommandBase.disable_help_on_parsing_error!` method.
-
-```crystal
-class Bookmark < Cli::Command
-  disable_help_on_parsing_error!
-
-  class Options
-    arg "url", required: true, desc: "a URL to be bookmarked"
-  end
-end
-```
-
-This only prints an error message:
-
-```
-Parsing Error: The URL argument is required.
 ```
