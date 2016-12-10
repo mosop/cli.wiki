@@ -18,15 +18,11 @@ Command.run # => ":)"
 
 The exit status of this compiled program depends on the Crystal compiler. (Probably 0)
 
-```crystal
-class Command < Cli::Command
-  def run
-    1
-  end
-end
+### Normal
 
-Command.run # => 0
-```
+
+
+### Error
 
 ### Exceptional
 
