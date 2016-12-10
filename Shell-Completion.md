@@ -123,6 +123,6 @@ crenv    cron     crontab  crystal
 
 For more information the compgen's -A option, see [the Bash's manual](https://www.gnu.org/software/bash/manual/html_node/Programmable-Completion-Builtins.html).
 
-#### Emulating the Bash's Action on Zsh (Experimental)
+#### Emulating the Action on Zsh (Experimental)
 
 For Zsh, Crystal CLI emulates the compgen command by the environment-dependent code.
