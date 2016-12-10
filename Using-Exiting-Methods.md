@@ -27,7 +27,9 @@ $ echo $?
 0
 ```
 
-exit! internally calls the standard `exit` method:
+### The Standard Exit Process
+
+exit! internally calls the standard `exit` method.
 
 ```crystal
 class FinallySmile < Cli::Command
