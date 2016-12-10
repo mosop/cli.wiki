@@ -107,7 +107,21 @@ end
 
 ### With Help
 
-If the help option is true, the command's help message is concatenated to the output message.
+If the help option is true, the command's help message will be printed.
+
+```crystal
+class HelpOrNothing < Cli::Command
+  class Options
+    bool "-h"
+  end
+
+  def run
+    exit! help: true if options.h?
+  end
+end
+```
+
+If the message argument is set, both the specified message and the help message will be printed.
 
 ```crystal
 class TheFriday < Cli::Command
