@@ -75,7 +75,7 @@ Finished in 1.49 milliseconds
 1 examples, 1 failures, 0 errors, 0 pending
 ```
 
-The exit command has the following named arguments:
+exit_command has the following named arguments:
 
 * output: A String or Regex value that is an expected output message. If nil or not specified, the test is omitted.
 * error: A String or Regex value that is an expected error output message. If nil or not specified, the test is omitted.
