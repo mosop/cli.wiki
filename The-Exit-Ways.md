@@ -30,6 +30,8 @@ end
 Error.run # exits the program with 1 as an exit code
 ```
 
+For more information about the exiting methods, see [[Using Exiting Methods]].
+
 ## Parsing Error
 
 If an Optarg::ParserError exception is raised in a running context, the exception is automatically rescued and converted to a new Cli::Exit exception. Then the newly created exception is raised and automatically rescued again.
