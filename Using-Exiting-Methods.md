@@ -16,7 +16,7 @@ class Mytrue < Cli::Command
   end
 end
 
-Mytrue.run ARGV
+Mytrue.run
 ```
 
 Output:
@@ -25,6 +25,29 @@ Output:
 $ mytrue
 $ echo $?
 0
+```
+
+exit! internally calls the standard `exit` method:
+
+```crystal
+class FinallySmile < Cli::Command
+  def run
+    puts ":("
+    exit!
+  end
+end
+
+at_exit { puts ":)" }
+
+FinallySmile.run
+```
+
+Output:
+
+```sh
+$ finally-smile
+:(
+:)
 ```
 
 [WIP]
