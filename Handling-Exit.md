@@ -2,20 +2,21 @@
 
 Crystal CLI provides the following ways to exit a command.
 
-### Normal
+### Non Explicit
 
-If `#run` normally returns, `.run` returns 0.
+If `#run` normally returns, `.run` directly returns the #run's return value.
 
 ```crystal
 class Command < Cli::Command
   def run
+    ":)"
   end
 end
 
-Command.run # => 0
+Command.run # => ":)"
 ```
 
-Even if `#run` returns other than 0, `.run` still returns 0.
+The return value of this compiled program depends on the Crystal compiler. (Probably 0)
 
 ```crystal
 class Command < Cli::Command
