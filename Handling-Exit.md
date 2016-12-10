@@ -18,20 +18,28 @@ Command.run # => ":)"
 
 The exit code of this compiled program depends on the Crystal compiler.
 
-### Normal
+### Exiting Methods
 
+When an exiting method is called in a running context, Crystal CLI raises Cli::Exit exception. The exception automatically rescued in the outermost context, that is usually the .run method, and the standard exit method is called with setting the status to a specified code. 
 
+```crystal
+class Command < Cli::Command
+  def run
+    exit! code: 1
+  end
+end
 
-### Error
+Command.run # exits the program with 1 as an exit code
+```
 
-### Exceptional
+### Exception
 
 If you raises an exception in a running context, Crystal CLI automatically rescues the exception only if the exception is one of the following types:
 
 * Cli::Exit
 * Optarg::ParserError
 
-Otherwise, the process is forcefully terminated. In this case, an exit status may be other than 0 but depends on the exception.
+Otherwise, the process is forcefully terminated. In this case, an exit code may be other than 0 but depends on the Crystal compiler.
 
 ```crystal
 class Command < Cli::Command
@@ -40,7 +48,7 @@ class Command < Cli::Command
   end
 end
 
-Command.run # => raises the error
+Command.run # => exits the program with raising the error
 ```
 
 [WIP]
