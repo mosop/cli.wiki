@@ -7,9 +7,9 @@ To invoke an *explicit exit*, use one of the exiting methods:
 
 ## exit!
 
-#### With No Arguments
-
 The exit! method is a general way to invoke an explicit exit.
+
+#### With No Arguments
 
 ```crystal
 class Mytrue < Cli::Command
