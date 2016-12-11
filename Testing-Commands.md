@@ -94,9 +94,9 @@ exit_command has the following named arguments:
 
 ## Testing Outputs
 
-In the test environment, the :out and :err IOs of a command IO are newly created Cli::Ios::Pipe objects, not the standard IOs. So you can read the pipe objects to get the output without capturing the standard IOs.
+In the test environment, the :out and :err named IOs are newly created Cli::Ios::Pipe objects, not the standard IOs. So you can read the named IOs to get the output without capturing the standard IOs.
 
-For more information about the command IO, see [[The Command IO]].
+For more information about the named IO, see [[Using Named IOs]].
 
 ```crystal
 require "spec"
