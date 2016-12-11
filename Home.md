@@ -7,5 +7,5 @@
 * [[Formatting Help Messages]]
 * [[Versioning Commands]]
 * [[The Command IO]]
-* [[Testing Explicit Exits]]
+* [[Testing Commands]]
 * [[Shell Completion]]
