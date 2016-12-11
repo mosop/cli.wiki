@@ -1,11 +1,11 @@
-A *command IO* is a Cli::IoHash object that contains named IO objects and is created for each command instance.
+Each command instance has a *named IO container*, a Cli::IoHash object. You can get a target IO object by a name from the container.
 
 By default, the following named IOs are automatically set:
 
 * :out : STDOUT. In the test environment, a Cli::Ios::Pipe object.
 * :err : STDERR. In the test environment, a Cli::Ios::Pipe object.
 
-To access a command IO in a running context, use the #io method. To access a named IO, call the command IO's [] method with a child name.
+To access a named IO container in a running context, use the #io method. To access each named IO, call the container's [] method with an IO's name.
 
 ```crystal
 class Smiley < Cli::Command
@@ -64,7 +64,7 @@ end
 
 ## Setting Custom Named IOs
 
-You can append your own named IO to a command IO.
+You can append your own named IO to a named IO container.
 
 ```crystal
 class SmileLog < Cli::Command
