@@ -6,5 +6,6 @@
 * [[Defining Subcommands]]
 * [[Formatting Help Messages]]
 * [[Versioning Commands]]
-* [[Shell Completion]]
+* [[The Command IO]]
 * [[Testing Explicit Exits]]
+* [[Shell Completion]]
