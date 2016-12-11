@@ -115,7 +115,7 @@ module SmileySpec
 
   it "works" do
     Smiley.run do |cmd|
-      cmd.out.gets_to_end.should eq ":)\n" # => OK
+      cmd.out.gets_to_end.should eq ":)\n" # OK
     end
   end
 end
