@@ -7,6 +7,7 @@
 * [[Defining Subcommands]]
 * [[Formatting Help Messages]]
 * [[Versioning Commands]]
+* [[Making Command Classes DRY]]
 * [[Using Named IOs]]
 * [[Testing Commands]]
 * [[Shell Completion]]
