@@ -44,7 +44,7 @@ end
 
 Gets an :out IO.
 
-``crystal
+```crystal
 class Smiley < Cli::Command
   def run
     out.puts ":)" # equivalent to io[:out].puts ":)"
