@@ -106,7 +106,7 @@ ENV["CRYSTAL_CLI_ENV"] = "test"
 
 class Smiley < Cli::Command
   def run
-    puts ":("
+    puts ":)"
   end
 end
 
@@ -115,7 +115,7 @@ module SmileySpec
 
   it "works" do
     Smiley.run do |cmd|
-      cmd.out.gets_to_end.should eq ":)\n" # => NG
+      cmd.out.gets_to_end.should eq ":)\n" # => OK
     end
   end
 end
