@@ -91,3 +91,9 @@ exit_command has the following named arguments:
 * output: A String or Regex value that is an expected output message. If nil or not specified, the test is omitted.
 * error: A String or Regex value that is an expected error output message. If nil or not specified, the test is omitted.
 * code: An Int32 value that is an expected exit code. If nil or not specified, the test is omitted.
+
+## Testing Outputs
+
+In the test environment, outputs to a command IO are written to a newly created pipe, not the standard IOs. So you can read the pipe to get the output without capturing the standard IOs.
+
+To read the pipe, just read the command IO. For more information about the command IO, see [[Command IOs]].
