@@ -1,4 +1,4 @@
-You can set a command's version with the `CommandBase.version` method.
+You can set a command's version with the `.version` method.
 
 ```crystal
 class Command < Cli::Command
@@ -6,7 +6,7 @@ class Command < Cli::Command
 end
 ```
 
-To access the version string in a running context, use the `CommandBase#version` method.
+To access the version string in a running context, use the `#version` method.
 
 ```crystal
 class Command < Cli::Command
@@ -14,18 +14,6 @@ class Command < Cli::Command
 
   def run
     version # => "1.0.0"
-  end
-end
-```
-
-Like the `CommandBase#help!` method, the `CommandBase#version!` method exits with a version string.
-
-```crystal
-class Command < Cli::Command
-  version "1.0.0"
-
-  def run
-    version! # prints "1.0.0" and exits
   end
 end
 ```
