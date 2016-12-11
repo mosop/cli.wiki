@@ -8,6 +8,7 @@ Crystal CLI provides the following events:
 ```crystal
 class FinallySmile < Cli::Command
   after_exit do |cmd, exit|
+    cmd.puts exit.message
     cmd.puts ":)"
   end
 
@@ -21,6 +22,7 @@ FinallySmile.run
 
 Output:
 ```
+:(
 :(
 :)
 ```
