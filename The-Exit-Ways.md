@@ -27,7 +27,7 @@ class Error < Cli::Command
   end
 end
 
-Error.run # exits the program with 1 as an exit code
+Error.run # exits the process with 1 as an exit code
 ```
 
 For more information about the exiting methods, see [[Using Exiting Methods]].
@@ -55,7 +55,7 @@ end
 Command.run %w()
 ```
 
-This prints an error message to STDERR and exits the program with 0 as an exit code.
+This prints an error message to STDERR and exits the process. The exit code is 0.
 
 Output:
 
