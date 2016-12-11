@@ -1,6 +1,7 @@
 * [Code Samples](https://github.com/mosop/cli#code_samples)
 * [[Basics]]
 * [[Parsing Options]]
+* [[Adding Commonly-Used Options]]
 * [[The Exit Ways]]
 * [[Using Exiting Methods]]
 * [[Defining Subcommands]]
