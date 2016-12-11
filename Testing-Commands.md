@@ -1,6 +1,16 @@
-Crystal CLI provides a way to test explicit exits without building individual binary executables.
+Crystal CLI provides several features to test commands without building individual binary executables.
 
-If the CYRSTAL_CLI_ENV environment variable is set to `test`, the exit! method does not actually exits. Instead, it returns a Cli::Exit exception. You can get informational values from the exception and test the values.
+## Setting the Testing Environment
+
+To use the testing features, set the CRYSTAL_CLI_ENV environment variable to `test`.
+
+```crystal
+ENV["CRYSTAL_CLI_ENV"] = "test"
+```
+
+## Testing Explicit Exits
+
+In the test environment, the exit! method does not actually exits. Instead, it returns a Cli::Exit exception. You can get informational values from the exception and test the values.
 
 A Cli::Exit object has the following methods:
 
@@ -27,7 +37,7 @@ exit.message # :)
 exit.code # 0
 ```
 
-## Spec Helper
+### Spec Helper
 
 Cli::Spec::Helper provides the `exit_command` matcher for testing explicit exits with crystal spec.
 
