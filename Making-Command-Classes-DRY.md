@@ -3,26 +3,26 @@ Crystal CLI supports inheritance for command classes.
 ## Class Inheritance
 
 ```crystal
-abstract class Face < Cli::Command
+abstract class Say < Cli::Command
   class Options
-    arg "face"
+    arg "message"
   end
 end
 
-class Hello < Face
+class Smile < Say
   def run
-    puts "hello #{args.face}"
+    puts "#{args.message} :)"
   end
 end
 
-class Bye < Face
+class Sad < Say
   def run
-    puts "bye #{args.face}"
+    puts "#{args.message} :("
   end
 end
 
-Hello.run [":)"] # prints hello :)
-Bye.run [":("] # prints bye :(
+Smile.run %w(hello) # prints hello :)
+Sad.run %w(bye) # prints bye :(
 ```
 
 ## Module Including/Extending
