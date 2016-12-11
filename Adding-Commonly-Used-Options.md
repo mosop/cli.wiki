@@ -1,4 +1,4 @@
-## Help
+## help
 
 The `Options.help` method adds the `-h` and `--help` options to your command. These options can be used to print a help message.
 
@@ -20,7 +20,7 @@ class Command < Cli::Command
 end
 ```
 
-## Version
+## version
 
 The `Options.version` method adds the `-v` and `--version` options to your command. These options can be used to print a version string.
 
