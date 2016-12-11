@@ -1,6 +1,4 @@
-A *command IO* is a Cli::IoHash object that is a terminal for reading and writing outputs and created for each command instance.
-
-A command IO contains named IO objects. So you can get a target IO object by a name.
+A *command IO* is a Cli::IoHash object that contains named IO objects and is created for each command instance.
 
 By default, the following named IOs are automatically set:
 
@@ -60,6 +58,22 @@ Gets an :err IO.
 class Smiley < Cli::Command
   def run
     err.puts ":(" # equivalent to io[:err].puts ":("
+  end
+end
+```
+
+## Setting Custom Named IOs
+
+You can append your own named IO to a command IO.
+
+```crystal
+class SmileLog < Cli::Command
+  on_initialize do |cmd|
+    cmd.io[:smiles] = File.open("/path/to/smiles", "w+")   
+  end
+
+  def run
+    io[:smiles].puts ":)"
   end
 end
 ```
