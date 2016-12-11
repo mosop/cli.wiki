@@ -32,7 +32,7 @@ For convenience, there are the following methods to access named IOs:
 
 Are delegated to call the puts and print methods of an :out IO.
 
-``crystal
+```crystal
 class Smiley < Cli::Command
   def run
     puts ":)" # equivalent to io[:out].puts ":)"
