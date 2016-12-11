@@ -9,5 +9,6 @@
 * [[Versioning Commands]]
 * [[Making Command Classes DRY]]
 * [[Using Named IOs]]
+* [[Callbacks]]
 * [[Testing Commands]]
 * [[Shell Completion]]
