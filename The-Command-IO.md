@@ -56,7 +56,7 @@ end
 
 Gets an :err IO.
 
-``crystal
+```crystal
 class Smiley < Cli::Command
   def run
     err.puts ":(" # equivalent to io[:err].puts ":("
