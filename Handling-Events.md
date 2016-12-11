@@ -3,7 +3,7 @@ A callback is a Proc object to be invoked when an event occur. The callback feat
 Crystal CLI provides the following events:
 
 * initialize: occurs when a command is initialized.
-* exit: occurs when a command exits. A callback receives a Cli::Exit object.
+* exit: occurs when a command ends or exits. A callback receives a Cli::Exit object.
 
 ```crystal
 class FinallySmile < Cli::Command
