@@ -1,4 +1,4 @@
-## Options.help
+## Help
 
 The `Options.help` method adds the `-h` and `--help` options to your command. These options can be used to print a help message.
 
