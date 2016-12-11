@@ -64,7 +64,7 @@ end
 
 ## Setting Custom Named IOs
 
-You can set your own named IO to a named IO container.
+You can set your own named IOs to a named IO container.
 
 ```crystal
 class SmileLog < Cli::Command
