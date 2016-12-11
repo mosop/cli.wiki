@@ -94,6 +94,29 @@ exit_command has the following named arguments:
 
 ## Testing Outputs
 
-In the test environment, outputs to a command IO are written to a newly created pipe, not the standard IOs. So you can read the pipe to get the output without capturing the standard IOs.
+In the test environment, the :out and :err IOs of a command IO are newly created Cli::Ios::Pipe objects, not the standard IOs. So you can read the pipe objects to get the output without capturing the standard IOs.
 
-To read the pipe, just read the command IO. For more information about the command IO, see [[Command IOs]].
+For more information about the command IO, see [[The Command IO]].
+
+```crystal
+require "spec"
+require "cli"
+
+ENV["CRYSTAL_CLI_ENV"] = "test"
+
+class Smiley < Cli::Command
+  def run
+    puts ":("
+  end
+end
+
+module SmileySpec
+  include Cli::Spec::Helper
+
+  it "works" do
+    Smiley.run do |cmd|
+      cmd.out.gets_to_end.should eq ":)\n" # => NG
+    end
+  end
+end
+```
