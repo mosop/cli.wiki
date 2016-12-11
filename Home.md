@@ -6,6 +6,6 @@
 * [[Defining Subcommands]]
 * [[Formatting Help Messages]]
 * [[Versioning Commands]]
-* [[The Command IO]]
+* [[Using Named IOs]]
 * [[Testing Commands]]
 * [[Shell Completion]]
