@@ -21,7 +21,7 @@ Smiley.run # prints ":)" to STDOUT
 
 ## Helper Methods
 
-For convenience, there are the following methods to read and write outputs using command IOs:
+For convenience, there are the following methods to access named IOs:
 
 * #puts
 * #print
