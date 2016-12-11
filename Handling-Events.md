@@ -16,7 +16,7 @@ class FinallySmile < Cli::Command
   end
 end
 
-FinallySmile.
+FinallySmile.run
 ```
 
 Output:
