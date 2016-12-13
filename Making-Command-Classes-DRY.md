@@ -46,7 +46,7 @@ class ReadConfig < Cli::Supercommand
     include ConfigFile
 
     def run
-      puts config["name"]
+      puts config["name"].as_s
     end
   end
 
@@ -54,7 +54,7 @@ class ReadConfig < Cli::Supercommand
     include ConfigFile
 
     def run
-      puts config["version"]
+      puts config["version"].as_s
     end
   end
 end
