@@ -29,7 +29,7 @@ This prints:
 
 ### Passing Arguments
 
-To pass argument to a command, call `.run` with arguments.
+To pass arguments to a command, call `.run` with arguments.
 
 ```crystal
 class Smile < Cli::Command
