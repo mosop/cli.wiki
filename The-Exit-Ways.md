@@ -18,7 +18,7 @@ The exit code of this compiled program depends on the Crystal compiler.
 
 ## Explicit Exit
 
-If an exiting method, such as #exit!, is called in a running context, an Cli::Exit exception is raised. The exception is automatically rescued and the standard `exit` method is called with setting the status to a specified code. 
+If an exiting method, such as #exit!, is called in a running context, a Cli::Exit exception is raised. The exception is automatically rescued and the standard `exit` method is called.
 
 ```crystal
 class Error < Cli::Command
