@@ -137,7 +137,7 @@ A String value that specfies a custom command execution.
 
 ```crystal
 class CompileCrystal < Cli::Command
-  arg "file", complete: "find src -regex '.*\\.cr'"
+  arg "file", complete: "find src -regex '.*\\.cr$'"
 end
 ```
 
