@@ -108,7 +108,7 @@ Options:
 
 ### Header and Footer
 
-The header and footer sections are not automatically defined. They appear only if you define them.
+The header and footer sections are not automatically generated. They appear only if you define them.
 
 To define those sections, use the methods: `Help.header` and `Help.footer`.
 
