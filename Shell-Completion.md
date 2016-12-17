@@ -165,4 +165,8 @@ src/cli/supercommand.cr
 src/cli/util/var.cr
 src/cli/version.cr
 src/cli.cr
+$ run-crystal src/cli/c
+src/cli/command.cr
+src/cli/command_base.cr
+src/cli/command_class.cr
 ```
