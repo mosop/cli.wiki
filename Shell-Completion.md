@@ -136,7 +136,7 @@ For Zsh, a generated script emulates the compgen command by the environment-depe
 A String value that specfies a custom command execution.
 
 ```crystal
-class RunCrystal < Cli::Command
+class CompileCrystal < Cli::Command
   arg "file", complete: "find src -regex '.*\\.cr'"
 end
 ```
@@ -144,7 +144,7 @@ end
 An output example:
 
 ```sh
-$ run-crystal
+$ compile-crystal
 src/cli/command.cr
 src/cli/command_base.cr
 src/cli/command_class.cr
@@ -165,8 +165,11 @@ src/cli/supercommand.cr
 src/cli/util/var.cr
 src/cli/version.cr
 src/cli.cr
-$ run-crystal src/cli/c
-src/cli/command.cr
-src/cli/command_base.cr
-src/cli/command_class.cr
+$ compile-crystal src/cli/o
+src/cli/option_metadata.cr
+src/cli/option_model/dsl.cr
+src/cli/option_model.cr
+src/cli/option_model_definition_mixins/base.cr
+src/cli/option_model_definitions/subcommand.cr
+src/cli/option_value_metadata.cr
 ```
