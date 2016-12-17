@@ -15,14 +15,14 @@ class Smile < Say
   end
 end
 
-class Sad < Say
+class Frown < Say
   def run
     puts "#{args.message} :("
   end
 end
 
 Smile.run %w(hello) # prints hello :)
-Sad.run %w(bye) # prints bye :(
+Frown.run %w(bye) # prints bye :(
 ```
 
 ## Module Including/Extending
