@@ -125,7 +125,7 @@ $ myexec cr
 crenv    cron     crontab  crystal
 ```
 
-For more information the compgen's -A option, see [the Bash's manual](https://www.gnu.org/software/bash/manual/html_node/Programmable-Completion-Builtins.html).
+For more information about the compgen's -A option, see [the Bash's manual](https://www.gnu.org/software/bash/manual/html_node/Programmable-Completion-Builtins.html).
 
 #### Emulating the Action on Zsh (Experimental)
 
