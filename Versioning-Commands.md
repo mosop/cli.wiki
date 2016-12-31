@@ -29,19 +29,17 @@ class Command < Cli::Supercommand
   command "specific"
   command "inherit"
 
-  module Commands
-    class Specific < Cli::Command
-      version "1.0.0"
+  class Specific < Cli::Command
+    version "1.0.0"
 
-      def run
-        version # => "1.0.0"
-      end
+    def run
+      version # => "1.0.0"
     end
+  end
 
-    class Inherit < Cli::Command
-      def run
-        version # => "1.1.0"
-      end
+  class Inherit < Cli::Command
+    def run
+      version # => "1.1.0"
     end
   end
 end
