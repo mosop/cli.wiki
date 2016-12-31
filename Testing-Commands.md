@@ -42,6 +42,8 @@ exit.code # 0
 Cli::Spec::Helper provides the `exit_command` matcher for testing explicit exits with crystal spec.
 
 ```crystal
+# test.cr
+
 require "spec"
 require "cli"
 require "cli/spec"
