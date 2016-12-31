@@ -172,7 +172,7 @@ Cake.run %w(--help)
 # Subcommands:
 #   cheese      New York-style
 #   chocolat    winter only
-#   strawberry  made with Toyonoka strawberry
+#   strawberry  made with Sachinoka strawberry
 #
 # Options:
 #   -h, --help  show this help
