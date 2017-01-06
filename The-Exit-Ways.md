@@ -110,5 +110,5 @@ class Command < Cli::Command
   end
 end
 
-Command.run # => does not rescue the exception
+Command.run # does not rescue the exception
 ```
