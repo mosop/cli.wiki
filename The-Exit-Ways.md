@@ -55,7 +55,7 @@ end
 Command.run %w()
 ```
 
-This prints an error message to STDERR and exits the process. The exit code is 0.
+This prints an error message to STDERR and exits the process. The exit code is 1.
 
 Output:
 
