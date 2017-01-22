@@ -16,12 +16,8 @@ To access parsed values in a running context, use the following methods:
 
 * options
 * args
-* named_args
 * nameless_args
-* parsed_args
 * unparsed_args
-
-These methods are proxy methods and internally invoke the corresponding optarg's API methods. The method names are the same as the optarg API.
 
 ```crystal
 class Smile < Cli::Command
