@@ -1,4 +1,5 @@
 * [Code Samples](https://github.com/mosop/cli#code_samples)
+* [API Document](http://mosop.me/cli/Cli.html)
 * [[Basics]]
 * [[Parsing Options]]
 * [[Adding Commonly-Used Options]]
