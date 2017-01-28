@@ -28,7 +28,7 @@ For convenience, there are the following methods to access named IOs:
 
 ### #puts and #print
 
-Are delegated to call the puts and print methods of an :out IO.
+Are delegated to call the puts and print methods of the :out IO.
 
 ```crystal
 class Smiley < Cli::Command
@@ -40,7 +40,7 @@ end
 
 ### #out
 
-Gets an :out IO.
+Gets the :out IO.
 
 ```crystal
 class Smiley < Cli::Command
@@ -52,7 +52,7 @@ end
 
 ### #err
 
-Gets an :err IO.
+Gets the :err IO.
 
 ```crystal
 class Frown < Cli::Command
@@ -64,7 +64,7 @@ end
 
 ## Setting Custom Named IOs
 
-You can set your own named IOs to a named IO container.
+You can set your own named IOs to the container.
 
 ```crystal
 class SmileLog < Cli::Command
