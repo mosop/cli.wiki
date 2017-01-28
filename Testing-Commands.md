@@ -1,4 +1,4 @@
-Crystal CLI provides several features to test commands without building individual binary executables.
+Crystal CLI provides several features to test commands without building binary executables.
 
 ## Setting the Testing Environment
 
