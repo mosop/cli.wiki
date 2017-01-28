@@ -116,7 +116,7 @@ class HelpOrNothing < Cli::Command
   end
 
   def run
-    exit! help: true if options.h?
+    exit! help: options.h?
   end
 end
 
