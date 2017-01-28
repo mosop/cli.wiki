@@ -20,7 +20,7 @@ end
 
 ## Default Subcommand
 
-You can mark one of subcommands as default. The default subcommand can be run without an explicit name in a command line.
+You can make one of subcommands a default. The default subcommand can be run without an explicit name in a command line.
 
 ```crystal
 class Bundle < Cli::Supercommand
