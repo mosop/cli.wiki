@@ -12,13 +12,6 @@ ENV["CRYSTAL_CLI_ENV"] = "test"
 
 In the test environment, the exit! method does not actually exits. Instead, it returns a Cli::Exit exception. You can get informational values from the exception and test the values.
 
-A Cli::Exit object has the following methods:
-
-* success? : tests if an exit code is 0
-* error? : tests if an exit code is other than 0
-* message : returns an output message
-* code : returns an exit code
-
 ```crystal
 require "cli"
 
@@ -86,12 +79,6 @@ Failures:
 Finished in 1.49 milliseconds
 1 examples, 1 failures, 0 errors, 0 pending
 ```
-
-exit_command has the following named arguments:
-
-* output: A String or Regex value that is an expected output message. If nil or not specified, the test is omitted.
-* error: A String or Regex value that is an expected error output message. If nil or not specified, the test is omitted.
-* code: An Int32 value that is an expected exit code. If nil or not specified, the test is omitted.
 
 ## Testing Outputs
 
