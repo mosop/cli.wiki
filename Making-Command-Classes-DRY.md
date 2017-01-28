@@ -36,7 +36,7 @@ module CongigFile
 
     @config : YAML::Any?
     def config
-      @config ||= YAML.parse(File.expand_path(options.c))
+      @config ||= YAML.parse(File.read(File.expand_path(options.c)))
     end
   end
 end
