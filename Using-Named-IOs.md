@@ -28,7 +28,7 @@ For convenience, there are the following methods to access named IOs:
 
 ### #puts and #print
 
-Are delegated to call the puts and print methods of the :out IO.
+Calls the :out IO's puts and print methods.
 
 ```crystal
 class Smiley < Cli::Command
