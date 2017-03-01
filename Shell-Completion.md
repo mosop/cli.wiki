@@ -48,20 +48,22 @@ An Array(String) value that replies word strings as completions.
 
 ```crystal
 class Horoscope < Cli::Command
-  string "--star", complete: %w(
-    aries
-    taurus
-    gemini
-    cancer
-    leo
-    virgo
-    libra
-    scorpio
-    sagittarius
-    capricorn
-    aquarius
-    pisces
-  )
+  class Options
+    string "--star", complete: %w(
+      aries
+      taurus
+      gemini
+      cancer
+      leo
+      virgo
+      libra
+      scorpio
+      sagittarius
+      capricorn
+      aquarius
+      pisces
+    )
+  end
 end
 ```
 
@@ -112,7 +114,9 @@ The available types are:
 
 ```crystal
 class Myexec < Cli::Command
-  arg "command_name", complete: :command
+  class Options
+    arg "command_name", complete: :command
+  end
 end
 ```
 
@@ -137,7 +141,9 @@ A String value that specfies a custom command execution.
 
 ```crystal
 class CompileCrystal < Cli::Command
-  arg "file", complete: "find src -regex '.*\\.cr$'"
+  class Options
+    arg "file", complete: "find src -regex '.*\\.cr$'"
+  end
 end
 ```
 
