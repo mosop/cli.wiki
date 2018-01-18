@@ -2,7 +2,7 @@
 
 Crystal CLI integrates its API with [optarg](https://github.com/mosop/optarg). optarg is a library for parsing command-line options and arguments.
 
-Once you define a command class, the class automatically have an optarg's model class that is named *Options*. You can define options and arguments inside the Options class.
+Once you define a command class, the class automatically has an optarg's model class that is named *Options*. You can define options and arguments inside the Options class.
 
 ```crystal
 class Smile < Cli::Command
