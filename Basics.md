@@ -18,7 +18,7 @@ class Smile < Cli::Command
   end
 end
 
-Main.run
+Smile.run
 ```
 
 This prints:
