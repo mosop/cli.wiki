@@ -38,7 +38,7 @@ class Smile < Cli::Command
   end
 end
 
-Main.run %w(hello)
+Smile.run %w(hello)
 ```
 
 This prints:
